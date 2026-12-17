@@ -78,3 +78,7 @@ Se quiser trocar uma ideia sobre tecnologia, projetos, ensino ou até nostalgia 
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dhDSouza/dhDSouza/output/pacman-contribution-graph.svg">
   <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/dhDSouza/dhDSouza/output/pacman-contribution-graph.svg">
 </picture>
+
+---
+
+![Snake animation](https://github.com/dhDSouza/dhDSouza/blob/output/github-contribution-grid-snake.svg)
